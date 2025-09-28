@@ -1,0 +1,19 @@
+{
+  "brand_name": "Glosario de Psicología — Semiología y Valoración",
+  "logo": "logo_psy.svg",
+  "colors": {
+    "--bg": "#ffffff",
+    "--text": "#0e1726",
+    "--muted": "#667085",
+    "--card": "#ffffff",
+    "--border": "#e6e8ec",
+    "--chip": "#f6f7f9",
+    "--chip-border": "#e6e8ec",
+    "--primary": "#2b8c7f",
+    "--badge-bg": "#e6f4f1",
+    "--badge-border": "#cbe7e1",
+    "--badge-text": "#125e56",
+    "--shadow": "0 2px 14px rgba(14,23,38,.06)"
+  },
+  "footer_note": "Compilado académico. Reemplaza terms.json para actualizar el contenido sin tocar el código."
+}

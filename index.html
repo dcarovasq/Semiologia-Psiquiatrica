@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title id="titleTag">Glosario</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="container header">
+    <div class="brand">
+      <img id="brandLogo" src="logo.svg" alt="logo">
+      <div class="brand-text">
+        <h1 id="brandName">Glosario</h1>
+        <p class="muted" id="brandSubtitle">Explora por categorías o busca términos, sinónimos y etiquetas.</p>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="search">
+        <input id="q" type="search" placeholder="Buscar término, frase exacta entre comillas, operadores (category:, tag:, source:)…">
+        <button id="clearBtn" class="ghost" title="Limpiar">×</button>
+      </div>
+      <div class="az">
+        <button class="chip" data-letter="*">A–Z</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Categorías</h2>
+      <div id="categories" class="chips"></div>
+    </section>
+
+    <section class="results-wrap">
+      <div class="results-head">
+        <h2 id="resultsTitle">Resultados</h2>
+        <div class="legend muted small">Soporta AND (con espacio), OR (con mayúsculas), comillas para exacto y operadores.</div>
+      </div>
+      <div id="results" class="grid"></div>
+    </section>
+  </main>
+
+  <dialog id="detail">
+    <article class="card card-lg">
+      <button id="closeDetail" class="close">×</button>
+      <h3 id="d_term"></h3>
+      <div class="kicker" id="d_cat"></div>
+      <p id="d_def"></p>
+      <div class="meta" id="d_meta"></div>
+      <div class="permalink small muted" id="d_link"></div>
+    </article>
+  </dialog>
+
+  <footer class="container muted small">
+    <p id="footerNote"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

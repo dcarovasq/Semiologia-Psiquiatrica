@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#2b8c7f"/>
+  <g fill="#ffffff" transform="translate(0,0)">
+    <text x="32" y="42" font-size="36" font-family="Georgia, serif" text-anchor="middle">Ψ</text>
+  </g>
+</svg>
